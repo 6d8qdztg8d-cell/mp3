@@ -1,0 +1,21 @@
+{
+  "name": "ai-music-downloader",
+  "version": "1.0.0",
+  "description": "AI-powered music downloader using OpenAI + YouTube",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "multer": "^2.1.1",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
